@@ -3,45 +3,57 @@
     <Package name="Tagging">
         <Key ID="STR_ACE_Tagging_ChalkBlack">
             <English>Chalk (Black)</English>
+            <French>Craie (noire)</French>
             <Spanish>Tiza (Negra)</Spanish>
             <Russian>Мел (Черный)</Russian>
             <German>Kreide (Schwarz)</German>
             <Japanese>チョーク (黒)</Japanese>
+            <Ukrainian>Чорна крейда</Ukrainian>
         </Key>
         <Key ID="STR_ACE_Tagging_ChalkBlue">
             <English>Chalk (Blue)</English>
+            <French>Craie (bleue)</French>
             <Spanish>Tiza (Azul)</Spanish>
             <Russian>Мел (Синий)</Russian>
             <German>Kreide (Blau)</German>
             <Japanese>チョーク (青)</Japanese>
+            <Ukrainian>Синя крейда</Ukrainian>
         </Key>
         <Key ID="STR_ACE_Tagging_ChalkGreen">
             <English>Chalk (Green)</English>
+            <French>Craie (verte)</French>
             <Spanish>Tiza (Verde)</Spanish>
             <Russian>Мел (Зеленый)</Russian>
             <German>Kreide (Grün)</German>
             <Japanese>チョーク (緑)</Japanese>
+            <Ukrainian>Зелена крейда</Ukrainian>
         </Key>
         <Key ID="STR_ACE_Tagging_ChalkRed">
             <English>Chalk (Red)</English>
+            <French>Craie (rouge)</French>
             <Spanish>Tiza (Roja)</Spanish>
             <Russian>Мел (Красный)</Russian>
             <German>Kreide (Rot)</German>
             <Japanese>チョーク (赤)</Japanese>
+            <Ukrainian>Червона крейда</Ukrainian>
         </Key>
         <Key ID="STR_ACE_Tagging_ChalkWhite">
             <English>Chalk (White)</English>
+            <French>Craie (blanche)</French>
             <Spanish>Tiza (Blanca)</Spanish>
             <Russian>Мел (Белый)</Russian>
             <German>Kreide (Weiß)</German>
             <Japanese>チョーク (白)</Japanese>
+            <Ukrainian>Біла крейда</Ukrainian>
         </Key>
         <Key ID="STR_ACE_Tagging_ChalkYellow">
             <English>Chalk (Yellow)</English>
+            <French>Craie (jaune)</French>
             <Spanish>Tiza (Amarilla)</Spanish>
             <Russian>Мел (Желтый)</Russian>
             <German>Kreide (Gelb)</German>
             <Japanese>チョーク (黄)</Japanese>
+            <Ukrainian>Жовта крейда</Ukrainian>
         </Key>
         <Key ID="STR_ACE_Tagging_LastUsed">
             <English>Last Used</English>
@@ -355,14 +367,16 @@
             <Korean>십자</Korean>
             <Japanese>十字</Japanese>
             <Chinesesimp>十字</Chinesesimp>
-            <Ukrainian>Перехрестя</Ukrainian>
+            <Ukrainian>Хрест</Ukrainian>
         </Key>
         <Key ID="STR_ACE_Tagging_descChalk">
             <English>A chalk marker for tagging walls.</English>
+            <French>Un crayon à la craie pour marquer les murs.</French>
             <Spanish>Tiza para marcar paredes.</Spanish>
             <Russian>Меловой маркер для разметки стен.</Russian>
             <German>Ein Kreidestift um Wände zu markieren.</German>
             <Japanese>壁に目印を描くためのチョークマーカー。</Japanese>
+            <Ukrainian>Шматок крейди для маркування стін.</Ukrainian>
         </Key>
         <Key ID="STR_ACE_Tagging_descSpraypaint">
             <English>A can of spray paint for tagging walls.</English>
@@ -391,7 +405,7 @@
             <Korean>마름모</Korean>
             <Japanese>菱形</Japanese>
             <Chinesesimp>菱形</Chinesesimp>
-            <Ukrainian>Діамант</Ukrainian>
+            <Ukrainian>Ромб</Ukrainian>
         </Key>
         <Key ID="STR_ACE_Tagging_square">
             <English>Square</English>
@@ -417,7 +431,7 @@
             <Korean>채워진 사각형</Korean>
             <Japanese>四角 (塗りつぶし)</Japanese>
             <Chinesesimp>实心方形</Chinesesimp>
-            <Ukrainian>Заповнений Квадрат</Ukrainian>
+            <Ukrainian>Заповнений квадрат</Ukrainian>
         </Key>
         <Key ID="STR_ACE_Tagging_stencilVehicle">
             <English>Vehicle ID Marking</English>
